@@ -1,4 +1,4 @@
-```md
+
 # Hi there! 👋 I'm Lucas
 
 💻 Passionate about software development and always learning something new.
