@@ -45,15 +45,6 @@
 
 ---
 
-## 🎮 Interests
-
-- 💻 Developing applications
-- 🎯 Counter-Strike 2
-- 🚗 Driving simulation games
-- 🐶 Spending time with my dog
-
----
-
 ### 📫 Connect with Me
 
 Feel free to check out my repositories and follow my journey as I continue learning and building new projects!
